@@ -5,7 +5,7 @@ import json
 import os
 
 # Import the function
-from your_module import process_nutritional_data_from_azurite  # replace 'your_module' with actual module name
+from lambda_function import process_nutritional_data_from_azurite  # replace 'your_module' with actual module name
 
 # Sample CSV data for testing
 SAMPLE_CSV = b"""Diet_type,Protein(g),Carbs(g),Fat(g)
@@ -15,7 +15,7 @@ Vegan,60,200,30
 Vegan,70,220,40
 """
 
-@patch("your_module.BlobServiceClient")  # patch the BlobServiceClient used in your function
+@patch("lambda_function.BlobServiceClient")  # patch the BlobServiceClient used in your function
 def test_process_nutritional_data_from_azurite(mock_blob_service_client):
     # Mock blob client and download
     mock_blob_client = MagicMock()
