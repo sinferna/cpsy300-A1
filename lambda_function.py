@@ -36,4 +36,4 @@ def process_nutritional_data_from_azurite():
     return "Data processed and stored successfully."
 
 # Run the function
-print(process_nutritional_data_from_azurite())
+#print(process_nutritional_data_from_azurite())
